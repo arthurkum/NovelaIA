@@ -1,0 +1,1 @@
+# Skill lista para Odysseus
